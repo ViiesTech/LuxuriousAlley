@@ -53,7 +53,7 @@ const Stylist = ({ navigation }) => {
                     </View>
                 </View>
                 <Br space={0.03} />
-                <View style={{flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', backgroundColor: Color('gold'), paddingVertical: height * 0.01, paddingHorizontal: width * 0.04, borderRadius: 20}}>
+                <TouchableOpacity onPress={() => navigation.navigate('Reviews')} style={{flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', backgroundColor: Color('gold'), paddingVertical: height * 0.01, paddingHorizontal: width * 0.04, borderRadius: 20}}>
                     <View>
                         <Pera style={{fontFamily: 'Poppins-Regular'}}>Customer reviews</Pera>
                         <Small style={{fontFamily: 'Poppins-Regular'}}>152 customer rating</Small>
@@ -65,7 +65,7 @@ const Stylist = ({ navigation }) => {
                         </View>
                         <Image source={require('../../../assets/card-ratings.png')} style={{borderRadius: 10, width: height * 0.07, height: height * 0.07}} />
                     </View>
-                </View>
+                </TouchableOpacity>
                 <Br space={0.03} />
                 <Tab
                     tab1="Services"

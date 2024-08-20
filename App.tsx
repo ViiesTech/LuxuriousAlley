@@ -31,6 +31,7 @@ import ResetPassword from './src/screens/Auth/ForgotPassword/ResetPassword';
 import Home from './src/screens/Dashboard/Home';
 import Trending from './src/screens/Dashboard/Trending';
 import Recent from './src/screens/Dashboard/Recent';
+import Nearby from './src/screens/Dashboard/Nearby';
 import Popular from './src/screens/Dashboard/Popular';
 import MyProfile from './src/screens/Dashboard/MyProfile';
 import ChangePassword from './src/screens/Dashboard/ChangePassword';
@@ -53,6 +54,7 @@ import RateExperience from './src/screens/Dashboard/RateExperience';
 import Appointments from './src/screens/Dashboard/Appointments';
 import AppointmentDetails from './src/screens/Dashboard/AppointmentDetails';
 import Stylist from './src/screens/Dashboard/Stylist';
+import Reviews from './src/screens/Dashboard/Reviews';
 
 // CHAT MODULE
 import Inbox from './src/screens/Dashboard/Chat/Inbox';
@@ -108,6 +110,9 @@ const Main = () => {
           </Stack.Screen>
           <Stack.Screen name="Trending">
             {props => <Screen component={<Trending {...props} />} />}
+          </Stack.Screen>
+          <Stack.Screen name="Nearby">
+            {props => <Screen component={<Nearby {...props} />} />}
           </Stack.Screen>
           <Stack.Screen name="Recent">
             {props => <Screen component={<Recent {...props} />} />}
@@ -165,6 +170,9 @@ const Main = () => {
           </Stack.Screen>
           <Stack.Screen name="Stylist">
             {props => <Screen component={<Stylist {...props} />} />}
+          </Stack.Screen>
+          <Stack.Screen name="Reviews">
+            {props => <Screen component={<Reviews {...props} />} />}
           </Stack.Screen>
 
           {/* CHAT MODULE */}

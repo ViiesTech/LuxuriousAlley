@@ -14,7 +14,7 @@ const Card = ({style, label, picture, address, distance, cWidth, onPress}: {onPr
     const iconImg = 15;
 
     return (
-        <TouchableOpacity onPress={() => Alert.alert('Not in working')}>
+        <TouchableOpacity onPress={() => onPress()}>
             <View style={[{position: 'relative', backgroundColor: Color('gold'), padding: 5, width: cardWidth, borderRadius: 10}, style]}>
                 <View style={{position: 'absolute', top: 10, left: 10, zIndex: 1}}>
                     <View style={{width: iconSize, height: iconSize, borderRadius: 100, backgroundColor: Color('modalBackground'), alignItems: 'center', justifyContent: 'center'}}>

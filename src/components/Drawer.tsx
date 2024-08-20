@@ -86,7 +86,7 @@ const Drawer = ({}: Props) => {
                     <DrawerItem 
                         icon={<Location size="20" color={Color('navbarIcon')} />}
                         label="Location"
-                        screen="Home"
+                        screen="Nearby"
                     />
                     <DrawerItem 
                         icon={<ShoppingCart size="20" color={Color('navbarIcon')} />}

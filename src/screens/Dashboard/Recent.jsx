@@ -1,6 +1,6 @@
 import React from 'react';
 import Background from '../../utils/Background';
-import { Dimensions, FlatList, View } from 'react-native';
+import { Alert, Dimensions, FlatList, View } from 'react-native';
 import Br from '../../components/Br';
 import { BackButton } from '../../components/Button';
 import { H4 } from '../../components/Text';
@@ -32,6 +32,7 @@ const Recent = ({ navigation }) => {
                         picture="https://pakobserver.net/wp-content/uploads/2020/06/images.jpeg"
                         address="los santos"
                         distance="3 km"
+                        onPress={() => Alert.alert('Not working')}
                     />}
                     columnWrapperStyle={{gap: 15, justifyContent: 'center'}}
                     ItemSeparatorComponent={() => <View style={{height: 15}} />}

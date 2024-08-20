@@ -16,7 +16,7 @@ const Categories = ({activeCard}: {activeCard: number}) => {
             <TouchableOpacity onPress={() => navigate('Trending')} style={{ alignItems: 'center', width: width * 0.2 }}>
                 <Image resizeMode='contain' source={trending} style={{ width: '100%' }} />
             </TouchableOpacity>
-            <TouchableOpacity onPress={() => navigate('Home')} style={{ alignItems: 'center', width: width * 0.2 }}>
+            <TouchableOpacity onPress={() => navigate('Nearby')} style={{ alignItems: 'center', width: width * 0.2 }}>
                 <Image resizeMode='contain' source={nearby} style={{ width: '100%' }} />
             </TouchableOpacity>
             <TouchableOpacity onPress={() => navigate('Recent')} style={{ alignItems: 'center', width: width * 0.2 }}>
